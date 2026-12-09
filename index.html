@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Powerful Websites — Simple Directory</title>
+<meta name="description" content="A simple, searchable directory of useful websites. Search, filter by category, or stumble on something new.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <h1>Powerful Websites</h1>
+  <p>A simple directory of useful sites. No accounts, no ads, no paywall.</p>
+  <div class="controls">
+    <input id="search" type="search" placeholder="Search sites… e.g. recipe, music, tv" aria-label="Search sites" autocomplete="off">
+    <button id="random" type="button">🎲 Stumble</button>
+  </div>
+  <div id="filters" class="filters" aria-label="Filter by category"></div>
+  <p id="count" class="count" aria-live="polite"></p>
+</header>
+
+<main>
+  <div id="grid" class="grid"></div>
+  <p id="empty" class="empty" hidden>No sites match that search. Try a different word or category.</p>
+</main>
+
+<footer>
+  <p>Inspired by the <a href="https://mcstumble.com/powerful" target="_blank" rel="noopener">Powerful Websites collection on McStumble</a> by Matty McTech (@setupspawn). This is an original, simplified rebuild — add your own favourites in <code>sites.json</code>.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
