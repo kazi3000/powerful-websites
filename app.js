@@ -11,12 +11,15 @@ function host(url) {
 }
 
 function renderFilters() {
+  const counts = {};
+  sites.forEach(s => { counts[s.category] = (counts[s.category] || 0) + 1; });
   const cats = ["All", ...new Set(sites.map(s => s.category))];
   filtersEl.innerHTML = "";
   cats.forEach(cat => {
+    const n = cat === "All" ? sites.length : counts[cat];
     const b = document.createElement("button");
     b.type = "button";
-    b.textContent = cat;
+    b.textContent = `${cat} (${n})`;
     b.className = cat === activeCategory ? "active" : "";
     b.onclick = () => { activeCategory = cat; renderFilters(); render(); };
     filtersEl.appendChild(b);
