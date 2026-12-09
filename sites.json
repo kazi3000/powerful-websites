@@ -1,1 +1,1724 @@
-[{"category":"Health","description":"Visual reference of exercises targeting each muscle group.","name":"Musclewiki","url":"https://musclewiki.com"},{"category":"Technology","description":"Disposable email addresses for temporary use and privacy.","name":"Temp Mail","url":"https://temp-mail.org/en"},{"category":"Food/Cooking","description":"Strips away extra text on recipe pages for a clean, concise recipe view.","name":"Justtherecipe","url":"https://justtherecipe.com"},{"category":"Fun","description":"Tracks broken McDonald's ice cream machines in real time.","name":"Mcbroken","url":"https://mcbroken.com"},{"category":"Food/Cooking","description":"Recipe suggestions based on what's already in your fridge.","name":"Myfridgefood","url":"https://myfridgefood.com"},{"category":"TV/Movies","description":"Nostalgic TV experience randomly playing 1990s content.","name":"My 90s TV","url":"https://my90stv.com"},{"category":"Food/Cooking","description":"Automatic meal planner tailored to your dietary goals.","name":"Eatthismuch","url":"https://eatthismuch.com"},{"category":"TV/Movies","description":"Search and compare streaming options for movies and shows.","name":"Justwatch","url":"https://www.justwatch.com"},{"category":"TV/Movies","description":"Identify and buy outfits seen on popular TV shows.","name":"Wornontv","url":"https://wornontv.net"},{"category":"Fun","description":"Virtually drive through cities worldwide while listening to local radio.","name":"Drive and Listen","url":"https://driveandlisten.herokuapp.com"},{"category":"Technology","description":"AI-powered design tools for background removal, restorations, and more.","name":"Hotpot","url":"https://hotpot.ai"},{"category":"Food/Cooking","description":"Discover cocktail recipes and mix ideas based on your available ingredients.","name":"Makemeacocktail","url":"https://makemeacocktail.com"},{"category":"Music","description":"Identify songs featured in TV shows and movies.","name":"Tunefind","url":"https://www.tunefind.com"},{"category":"Gaming","description":"Retro console and arcade games emulator in your browser.","name":"Playretrogames","url":"https://playretrogames.com"},{"category":"Home","description":"Simple floor planning tool to arrange furniture in virtual rooms.","name":"Planyourroom","url":"https://www.planyourroom.com"}]
+[
+  {
+    "category": "Health",
+    "description": "Visual reference of exercises targeting each muscle group.",
+    "name": "Musclewiki",
+    "url": "https://musclewiki.com",
+    "part": 1
+  },
+  {
+    "category": "Technology",
+    "description": "Disposable email addresses for temporary use and privacy.",
+    "name": "Temp Mail",
+    "url": "https://temp-mail.org/en",
+    "part": 2
+  },
+  {
+    "category": "Food/Cooking",
+    "description": "Strips away extra text on recipe pages for a clean, concise recipe view.",
+    "name": "Justtherecipe",
+    "url": "https://justtherecipe.com",
+    "part": 3
+  },
+  {
+    "category": "Fun",
+    "description": "Tracks broken McDonald's ice cream machines in real time.",
+    "name": "Mcbroken",
+    "url": "https://mcbroken.com",
+    "part": 5
+  },
+  {
+    "category": "Food/Cooking",
+    "description": "Recipe suggestions based on what's already in your fridge.",
+    "name": "Myfridgefood",
+    "url": "https://myfridgefood.com",
+    "part": 6
+  },
+  {
+    "category": "TV/Movies",
+    "description": "Nostalgic TV experience randomly playing 1990s content.",
+    "name": "My 90s TV",
+    "url": "https://my90stv.com",
+    "part": 7
+  },
+  {
+    "category": "Food/Cooking",
+    "description": "Automatic meal planner tailored to your dietary goals.",
+    "name": "Eatthismuch",
+    "url": "https://eatthismuch.com",
+    "part": 8
+  },
+  {
+    "category": "TV/Movies",
+    "description": "Search and compare streaming options for movies and shows.",
+    "name": "Justwatch",
+    "url": "https://www.justwatch.com",
+    "part": 9
+  },
+  {
+    "category": "TV/Movies",
+    "description": "Identify and buy outfits seen on popular TV shows.",
+    "name": "Wornontv",
+    "url": "https://wornontv.net",
+    "part": 10
+  },
+  {
+    "category": "Fun",
+    "description": "Virtually drive through cities worldwide while listening to local radio.",
+    "name": "Drive and Listen",
+    "url": "https://driveandlisten.herokuapp.com",
+    "part": 12
+  },
+  {
+    "category": "Technology",
+    "description": "AI-powered design tools for background removal, restorations, and more.",
+    "name": "Hotpot",
+    "url": "https://hotpot.ai",
+    "part": 13
+  },
+  {
+    "part": 14,
+    "name": "WiFi spc",
+    "category": "General",
+    "description": "Get WiFi Passwords for different stores and restaurants.",
+    "url": "https://wifispc.com"
+  },
+  {
+    "part": 15,
+    "name": "Body Visualizer",
+    "category": "General",
+    "description": "Create different body proportions",
+    "url": "https://bodyvisualizer.com/"
+  },
+  {
+    "category": "Food/Cooking",
+    "description": "Discover cocktail recipes and mix ideas based on your available ingredients.",
+    "name": "Makemeacocktail",
+    "url": "https://makemeacocktail.com",
+    "part": 16
+  },
+  {
+    "category": "Music",
+    "description": "Identify songs featured in TV shows and movies.",
+    "name": "Tunefind",
+    "url": "https://www.tunefind.com",
+    "part": 17
+  },
+  {
+    "category": "Gaming",
+    "description": "Retro console and arcade games emulator in your browser.",
+    "name": "Playretrogames",
+    "url": "https://playretrogames.com",
+    "part": 18
+  },
+  {
+    "category": "Home",
+    "description": "Simple floor planning tool to arrange furniture in virtual rooms.",
+    "name": "Planyourroom",
+    "url": "https://www.planyourroom.com",
+    "part": 19
+  },
+  {
+    "part": 20,
+    "name": "Alternative To",
+    "category": "General",
+    "description": "Find Alternatives to different software programs",
+    "url": "https://alternativeto.net/"
+  },
+  {
+    "part": 21,
+    "name": "Smmry",
+    "category": "General",
+    "description": "Summarize text that you paste",
+    "url": "https://smmry.com/"
+  },
+  {
+    "part": 22,
+    "name": "Amazon Style Snap",
+    "category": "General",
+    "description": "Find products on amazon matching a picture you upload",
+    "url": "https://www.amazon.com/stylesnap"
+  },
+  {
+    "part": 23,
+    "name": "3 Websites for School",
+    "category": "General",
+    "description": "Link to TikTok Showing websites for School",
+    "url": "https://bit.ly/2XWenNw"
+  },
+  {
+    "part": 24,
+    "name": "House Creep",
+    "category": "General",
+    "description": "Discover what illegal things happened in your neighborhood",
+    "url": "https://www.housecreep.com/"
+  },
+  {
+    "part": 25,
+    "name": "The In Paint",
+    "category": "General",
+    "description": "Remove unwanted things from your pictures.",
+    "url": "https://theinpaint.com"
+  },
+  {
+    "part": 26,
+    "name": "Remove BG",
+    "category": "General",
+    "description": "Remove the background from images",
+    "url": "https://remove.bg"
+  },
+  {
+    "part": 27,
+    "name": "Will Robots Take my Job",
+    "category": "General",
+    "description": "Find the percentage chance a robot will take your job",
+    "url": "https://willrobotstakemyjob.com/"
+  },
+  {
+    "part": 28,
+    "name": "Amazon Outlet",
+    "category": "General",
+    "description": "Search through Amazon’s overstock deals.",
+    "url": "https://www.amazon.com/Outlet"
+  },
+  {
+    "part": 29,
+    "name": "Retail Me Not",
+    "category": "General",
+    "description": "Get coupons for different retail websites.",
+    "url": "https://retailmenot.com"
+  },
+  {
+    "part": 30,
+    "name": "Kick Resume",
+    "category": "General",
+    "description": "Create a resume using proven resume templates",
+    "url": "https://bit.ly/2Y5rMDa"
+  },
+  {
+    "part": 31,
+    "name": "Foto Forensics",
+    "category": "General",
+    "description": "Determine if a image has been photoshopped.",
+    "url": "http://fotoforensics.com/"
+  },
+  {
+    "part": 32,
+    "name": "Yummly",
+    "category": "General",
+    "description": "Find recipes just for you",
+    "url": "https://www.yummly.com/"
+  },
+  {
+    "part": 33,
+    "name": "3 Work From Home Websites",
+    "category": "General",
+    "description": "Link to TikTok Video showing work from home websites.",
+    "url": "https://bit.ly/3Fe0mMq"
+  },
+  {
+    "part": 34,
+    "name": "Photopea",
+    "category": "General",
+    "description": "Online photoshop alternative",
+    "url": "https://www.photopea.com/"
+  },
+  {
+    "part": 35,
+    "name": "City Protect",
+    "category": "General",
+    "description": "Find police incidents within your city",
+    "url": "https://Cityprotect.com"
+  },
+  {
+    "part": 36,
+    "name": "2 School Websites",
+    "category": "General",
+    "description": "Cheat Sheets for school",
+    "url": "https://cheatography.com"
+  },
+  {
+    "part": 36,
+    "name": "Wolframalpha",
+    "category": "General",
+    "description": "Have the computer solve your homework problems",
+    "url": "https://www.wolframalpha.com/"
+  },
+  {
+    "part": 37,
+    "name": "Explore",
+    "category": "General",
+    "description": "Watch animal livestreams from around the world",
+    "url": "https://explore.org/"
+  },
+  {
+    "part": 38,
+    "name": "Coding Game",
+    "category": "General",
+    "description": "Learn how to code video games",
+    "url": "https://www.codingame.com/start"
+  },
+  {
+    "part": 38,
+    "name": "Lozo",
+    "category": "General",
+    "description": "Get coupons for retail stores",
+    "url": "https://lozo.com/"
+  },
+  {
+    "part": 39,
+    "name": "Amazon Warehouse",
+    "category": "General",
+    "description": "Search through Amazon returns for deals.",
+    "url": "https://us.amazon.com/Warehouse-Deals/b?node=10158976011"
+  },
+  {
+    "part": 40,
+    "name": "Future Me",
+    "category": "General",
+    "description": "Write a letter to your future self",
+    "url": "https://www.futureme.org/"
+  },
+  {
+    "part": 41,
+    "name": "Radiooooo",
+    "category": "General",
+    "description": "Listen to music from different decades",
+    "url": "https://radiooooo.com/"
+  },
+  {
+    "part": 43,
+    "name": "How Normal am I",
+    "category": "General",
+    "description": "Find out how normal you are.",
+    "url": "https://www.hownormalami.eu/"
+  },
+  {
+    "part": 44,
+    "name": "Camel Camel Camel",
+    "category": "General",
+    "description": "Get the price history and set alerts for Amazon Products",
+    "url": "https://camelcamelcamel.com/"
+  },
+  {
+    "part": 45,
+    "name": "Forebears",
+    "category": "General",
+    "description": "Get cool facts about your last name",
+    "url": "https://forebears.io/"
+  },
+  {
+    "part": 46,
+    "name": "Flight Radar 24",
+    "category": "General",
+    "description": "Live global flight tracking (real time)",
+    "url": "https://www.flightradar24.com/"
+  },
+  {
+    "part": 47,
+    "name": "Emergency and Disaster Info",
+    "category": "General",
+    "description": "Map of global emergencies and disasters",
+    "url": "https://rsoe-edis.org/"
+  },
+  {
+    "part": 48,
+    "name": "3 Websites for Summer Jobs",
+    "category": "General",
+    "description": "Link to TikTok showing websites for summer jobs",
+    "url": "https://bit.ly/3zW9CAR"
+  },
+  {
+    "part": 49,
+    "name": "marine Traffic",
+    "category": "General",
+    "description": "Live map of global marine traffic",
+    "url": "https://www.marinetraffic.com/"
+  },
+  {
+    "part": 50,
+    "name": "Slides Carnival",
+    "category": "General",
+    "description": "Find slides and templates for powerpoint presentations",
+    "url": "https://www.slidescarnival.com/"
+  },
+  {
+    "part": 51,
+    "name": "AI Gahaku",
+    "category": "General",
+    "description": "Turn your picture into a masterpiece",
+    "url": "https://ai-art.tokyo/en/"
+  },
+  {
+    "part": 52,
+    "name": "Outrider Nuclear Bomb",
+    "category": "General",
+    "description": "Find out what would happen if a nuclear weapon dropped near you",
+    "url": "https://outrider.org/nuclear-weapons/interactive/bomb-blast"
+  },
+  {
+    "part": 53,
+    "name": "Room Styler",
+    "category": "General",
+    "description": "Design and style any room in your house",
+    "url": "https://roomstyler.com"
+  },
+  {
+    "part": 54,
+    "name": "Leo Labs",
+    "category": "General",
+    "description": "Tracks all satellites and debri in space",
+    "url": "https://platform.leolabs.space/visualization"
+  },
+  {
+    "part": 55,
+    "name": "Security",
+    "category": "General",
+    "description": "How secure is your password?",
+    "url": "https://www.security.org/how-secure-is-my-password/"
+  },
+  {
+    "part": 56,
+    "name": "Stellarium",
+    "category": "General",
+    "description": "Look at a map of the stars from your location",
+    "url": "https://stellarium-web.org/"
+  },
+  {
+    "part": 57,
+    "name": "My Heritage",
+    "category": "General",
+    "description": "Animate old Photos",
+    "url": "https://www.myheritage.com/deep-nostalgia"
+  },
+  {
+    "part": 58,
+    "name": "Find a Grave",
+    "category": "General",
+    "description": "Find the gravesite of celebrities and people",
+    "url": "https://www.findagrave.com/"
+  },
+  {
+    "part": 59,
+    "name": "Broadcastify",
+    "category": "General",
+    "description": "Listen to live police and fire radio",
+    "url": "https://www.broadcastify.com/"
+  },
+  {
+    "part": 60,
+    "name": "Online OCR",
+    "category": "General",
+    "description": "Convert a PDF to word doc",
+    "url": "https://www.onlineocr.net/"
+  },
+  {
+    "part": 61,
+    "name": "Panzoid",
+    "category": "General",
+    "description": "Create your very own Youtube Intros",
+    "url": "https://panzoid.com/"
+  },
+  {
+    "part": 62,
+    "name": "Davinci Resolve",
+    "category": "General",
+    "description": "Free video editing software",
+    "url": "https://www.blackmagicdesign.com/"
+  },
+  {
+    "part": 63,
+    "name": "Unscreen",
+    "category": "General",
+    "description": "Remove the background from videos",
+    "url": "https://www.unscreen.com/"
+  },
+  {
+    "part": 64,
+    "name": "Dictation io",
+    "category": "General",
+    "description": "Type with your voice",
+    "url": "https://dictation.io/"
+  },
+  {
+    "part": 65,
+    "name": "Snapdrop",
+    "category": "General",
+    "description": "Transfer files over your WiFi",
+    "url": "https://snapdrop.net/"
+  },
+  {
+    "part": 66,
+    "name": "Netflix Codes",
+    "category": "General",
+    "description": "Find codes for secret Netflix categories",
+    "url": "https://www.netflix-codes.com/"
+  },
+  {
+    "part": 67,
+    "name": "Rave DJ",
+    "category": "General",
+    "description": "Create cool mashups with songs",
+    "url": "https://rave.dj/"
+  },
+  {
+    "part": 68,
+    "name": "Tailor Brands",
+    "category": "General",
+    "description": "Create your own Logo",
+    "url": "https://tailorbrands.go2cloud.org/SH4Y"
+  },
+  {
+    "part": 69,
+    "name": "Natural Readers",
+    "category": "General",
+    "description": "Powerful Text to Speech",
+    "url": "https://www.naturalreaders.com/"
+  },
+  {
+    "part": 70,
+    "name": "Lightning Maps",
+    "category": "General",
+    "description": "Track real time lightning strikes",
+    "url": "https://www.lightningmaps.org/"
+  },
+  {
+    "part": 71,
+    "name": "Tailor Nova",
+    "category": "General",
+    "description": "Design clothing and get the patterns.",
+    "url": "https://tailornova.com/"
+  },
+  {
+    "part": 72,
+    "name": "Animatron",
+    "category": "General",
+    "description": "Create your own Animations",
+    "url": "https://animatron.com"
+  },
+  {
+    "part": 73,
+    "name": "Gardena",
+    "category": "General",
+    "description": "Design your own garden and backyard",
+    "url": "https://my-garden.gardena.com/int"
+  },
+  {
+    "part": 74,
+    "name": "YOUDJ",
+    "category": "General",
+    "description": "Create Mixes and DJ in your browser",
+    "url": "https://you.dj/"
+  },
+  {
+    "part": 75,
+    "name": "Vocal Remover",
+    "category": "General",
+    "description": "Isolate the vocals and music from a song",
+    "url": "https://vocalremover.com"
+  },
+  {
+    "part": 76,
+    "name": "Sleepy Time",
+    "category": "General",
+    "description": "Calculate the perfect time to go to sleep",
+    "url": "https://sleepyti.me"
+  },
+  {
+    "part": 77,
+    "name": "Essay Typer",
+    "category": "General",
+    "description": "Let the computer write an essay for you",
+    "url": "https://essaytyper.com"
+  },
+  {
+    "part": 78,
+    "name": "Nvidia Inpainting",
+    "category": "General",
+    "description": "Let ai retouch your photos",
+    "url": "https://www.nvidia.com/research/inpainting/index.html"
+  },
+  {
+    "part": 79,
+    "name": "Online Sequencer",
+    "category": "General",
+    "description": "Make music online",
+    "url": "https://onlinesequencer.net/"
+  },
+  {
+    "part": 80,
+    "name": "Synthesia",
+    "category": "General",
+    "description": "Let an AI do your presentations",
+    "url": "https://synthesia.io/"
+  },
+  {
+    "part": 81,
+    "name": "Youtube Downloader",
+    "category": "General",
+    "description": "Easy way to download youtube videos",
+    "url": "https://yt5s.com/en10"
+  },
+  {
+    "part": 82,
+    "name": "Import Yeti",
+    "category": "General",
+    "description": "Find the suppliers for different US companies",
+    "url": "https://www.importyeti.com/"
+  },
+  {
+    "part": 83,
+    "name": "Omni Calculator",
+    "category": "General",
+    "description": "List of 2000+ free calculators",
+    "url": "https://www.omnicalculator.com/"
+  },
+  {
+    "part": 84,
+    "name": "Which Book",
+    "category": "General",
+    "description": "Discover a great book based on your filters",
+    "url": "https://whichbook.net/"
+  },
+  {
+    "part": 85,
+    "name": "A Good Movie",
+    "category": "General",
+    "description": "Find movies and shows based on your mood",
+    "url": "https://agoodmovietowatch.com/"
+  },
+  {
+    "part": 86,
+    "name": "Music Map",
+    "category": "General",
+    "description": "Find similar artists to one you typed in",
+    "url": "https://www.music-map.com/"
+  },
+  {
+    "part": 87,
+    "name": "Desk Spacing",
+    "category": "General",
+    "description": "Create your dream copmuter setup",
+    "url": "https://deskspacing.com/"
+  },
+  {
+    "part": 88,
+    "name": "Review Meta",
+    "category": "General",
+    "description": "Filter out fake reviews from amazon",
+    "url": "https://reviewmeta.com/"
+  },
+  {
+    "part": 89,
+    "name": "Date Night Movies",
+    "category": "General",
+    "description": "Type in two movies and get a recommendation",
+    "url": "https://datenightmovies.com/"
+  },
+  {
+    "part": 90,
+    "name": "Is there any Deal",
+    "category": "General",
+    "description": "Find deals on video games",
+    "url": "https://isthereanydeal.com/"
+  },
+  {
+    "part": 91,
+    "name": "Don Jon",
+    "category": "General",
+    "description": "Generate maps, worlds and characters for Dungeons and Dragons",
+    "url": "https://donjon.bin.sh/"
+  },
+  {
+    "part": 92,
+    "name": "Reel Good",
+    "category": "General",
+    "description": "Play roulette to get random movies from netflix",
+    "url": "https://reelgood.com/roulette/netflix"
+  },
+  {
+    "part": 93,
+    "name": "Taste Atlas",
+    "category": "General",
+    "description": "Discover food from around the world",
+    "url": "https://www.tasteatlas.com/"
+  },
+  {
+    "part": 94,
+    "name": "What the Font?",
+    "category": "General",
+    "description": "Identify the font from pictures",
+    "url": "https://www.myfonts.com/WhatTheFont/"
+  },
+  {
+    "part": 95,
+    "name": "Seat Guru",
+    "category": "General",
+    "description": "Find the best seats on an airplane",
+    "url": "https://www.seatguru.com/"
+  },
+  {
+    "part": 96,
+    "name": "Hemingway App",
+    "category": "General",
+    "description": "Let ai help you improve your essays",
+    "url": "https://hemingwayapp.com/"
+  },
+  {
+    "part": 97,
+    "name": "Autum",
+    "category": "General",
+    "description": "Find the next movie or tv show to binge based on filters",
+    "url": "https://autum.com/"
+  },
+  {
+    "part": 98,
+    "name": "Hack the Menu",
+    "category": "General",
+    "description": "Discover secret menu items at fast food restaurants",
+    "url": "http://hackthemenu.com/"
+  },
+  {
+    "part": 99,
+    "name": "Who Sampled",
+    "category": "General",
+    "description": "Find covers of songs and artists who sampled songs",
+    "url": "https://www.whosampled.com/"
+  },
+  {
+    "part": 101,
+    "name": "YT5s",
+    "category": "General",
+    "description": "Download Youtube Videos",
+    "url": "https://yt5s.com/en12"
+  },
+  {
+    "part": 102,
+    "name": "QuiverQuant",
+    "category": "General",
+    "description": "Find public information about stocks including which politicians bought and sold",
+    "url": "https://www.quiverquant.com/"
+  },
+  {
+    "part": 103,
+    "name": "EDX",
+    "category": "General",
+    "description": "Take free courses online from big universities like Harvard and MIT",
+    "url": "https://www.edx.org/"
+  },
+  {
+    "part": 104,
+    "name": "Namechk",
+    "category": "General",
+    "description": "Check if a username is availble on multiple social media sites",
+    "url": "https://namechk.com/"
+  },
+  {
+    "part": 105,
+    "name": "What Should I Make for Dinner?",
+    "category": "General",
+    "description": "Get recommendations/recipes on what you should make for dinner",
+    "url": "http://whatthefuckshouldimakefordinner.com/"
+  },
+  {
+    "part": 106,
+    "name": "Account Killer",
+    "category": "General",
+    "description": "Find out how to delete social media accounts",
+    "url": "https://www.accountkiller.com/en/home"
+  },
+  {
+    "part": 107,
+    "name": "Cleanup Pictures",
+    "category": "General",
+    "description": "Delete objects from pictures",
+    "url": "https://cleanup.pictures/"
+  },
+  {
+    "part": 108,
+    "name": "Pre Post Seo",
+    "category": "General",
+    "description": "Check for plagiarism and rewrite articles / essays",
+    "url": "https://www.prepostseo.com/"
+  },
+  {
+    "part": 109,
+    "name": "Open Payments Physicians",
+    "category": "General",
+    "description": "Find out who is paying your doctors and hospitals",
+    "url": "https://openpaymentsdata.cms.gov/"
+  },
+  {
+    "part": 110,
+    "name": "Lit solustions",
+    "category": "General",
+    "description": "Find answers to your textbook questions",
+    "url": "https://www.litsolutions.org/"
+  },
+  {
+    "part": 111,
+    "name": "Remote Ok",
+    "category": "General",
+    "description": "Find remote jobs online",
+    "url": "https://www.remoteok.com"
+  },
+  {
+    "part": 112,
+    "name": "Wifi Map",
+    "category": "General",
+    "description": "Get a map and passwords for public wifi",
+    "url": "https://www.wifimap.io"
+  },
+  {
+    "part": 113,
+    "name": "Docsity",
+    "category": "General",
+    "description": "Find study documents for your college classes",
+    "url": "https://www.docsity.com"
+  },
+  {
+    "part": 114,
+    "name": "Darebee",
+    "category": "General",
+    "description": "Printable workout sheets",
+    "url": "https://www.darebee.com"
+  },
+  {
+    "part": 115,
+    "name": "Yandex",
+    "category": "General",
+    "description": "Reverse image search engine",
+    "url": "https://www.yandex.com/images"
+  },
+  {
+    "part": 116,
+    "name": "Can you run it?",
+    "category": "General",
+    "description": "Check to see if you can run a PC game.",
+    "url": "https://www.systemrequirementslab.com/cyri"
+  },
+  {
+    "part": 118,
+    "name": "Violation Tracker",
+    "category": "General",
+    "description": "Find violations companies are committing",
+    "url": "https://www.goodjobsfirst.org/violation-tracker"
+  },
+  {
+    "part": 119,
+    "name": "Animated Drawings",
+    "category": "General",
+    "description": "Turn your child’s drawing or yours into an animated drawing",
+    "url": "https://www.sketch.metademolab.com/"
+  },
+  {
+    "part": 120,
+    "name": "Uberduck",
+    "category": "General",
+    "description": "Celebrity Text to speech",
+    "url": "https://www.uberduck.ai"
+  },
+  {
+    "part": 121,
+    "name": "TOSDR",
+    "category": "General",
+    "description": "Summarized and graded terms of service for companies",
+    "url": "https://www.tosdr.org"
+  },
+  {
+    "part": 122,
+    "name": "Corrupt a File",
+    "category": "General",
+    "description": "Upload a file and corrupt it.",
+    "url": "https://www.corrupt-a-file.net"
+  },
+  {
+    "part": 123,
+    "name": "Get Human",
+    "category": "General",
+    "description": "Find the quickest way to get human customer support at companies",
+    "url": "https://www.gethuman.com"
+  },
+  {
+    "part": 124,
+    "name": "Class Central",
+    "category": "General",
+    "description": "List of thousands of free certificates and badges",
+    "url": "https://www.classcentral.com/report/free-certificates/"
+  },
+  {
+    "part": 125,
+    "name": "Draft Map",
+    "category": "General",
+    "description": "Paste text and find mistakes in your essays",
+    "url": "https://www.draftmap.com"
+  },
+  {
+    "part": 126,
+    "name": "Capitol Trades",
+    "category": "General",
+    "description": "Follow stock market trades from politicians",
+    "url": "https://www.app.capitoltrades.com"
+  },
+  {
+    "part": 127,
+    "name": "Azgaar Map",
+    "category": "General",
+    "description": "Generate maps for DND or writing",
+    "url": "https://azgaar.github.io/Fantasy-Map-Generator/"
+  },
+  {
+    "part": 128,
+    "name": "I Love PDF + Tinywow",
+    "category": "General",
+    "description": "All the PDF tools you will need. Merge, Split, Protect, + More",
+    "url": "https://www.ilovepdf.com"
+  },
+  {
+    "part": 129,
+    "name": "Stain Solutions",
+    "category": "General",
+    "description": "List the best way to remove stains from different materials",
+    "url": "https://web.extension.illinois.edu/stain/"
+  },
+  {
+    "part": 130,
+    "name": "Lullar",
+    "category": "General",
+    "description": "Find Social Media profiles using someone’s username",
+    "url": "https://www.lullar.com/"
+  },
+  {
+    "part": 131,
+    "name": "IRS Free File",
+    "category": "General",
+    "description": "File your taxes for free using IRS provided apps",
+    "url": "https://apps.irs.gov/app/freeFile"
+  },
+  {
+    "part": 132,
+    "name": "Free Learning List",
+    "category": "General",
+    "description": "Free places to learn on the internet ranked and categorized",
+    "url": "https://freelearninglist.org/"
+  },
+  {
+    "part": 133,
+    "name": "Gas Buddy",
+    "category": "General",
+    "description": "Find the cheapest places to buy gas for your vehicle",
+    "url": "https://www.gasbuddy.com/"
+  },
+  {
+    "part": 134,
+    "name": "Flow CV",
+    "category": "General",
+    "description": "Get help creating your resume",
+    "url": "https://flowcv.io/"
+  },
+  {
+    "part": 135,
+    "name": "Quillbot",
+    "category": "General",
+    "description": "Paraphrase your essays or emails",
+    "url": "https://quillbot.com/"
+  },
+  {
+    "part": 136,
+    "name": "Atlas Obscura",
+    "category": "General",
+    "description": "Discover hidden wonders in cities while traveling",
+    "url": "https://www.atlasobscura.com/"
+  },
+  {
+    "part": 137,
+    "name": "This Person Does Not Exist",
+    "category": "General",
+    "description": "Randomly generate people using AI",
+    "url": "https://this-person-does-not-exist.com/en"
+  },
+  {
+    "part": 138,
+    "name": "Dimensions",
+    "category": "General",
+    "description": "Database of dimensions for tons of objections.",
+    "url": "https://www.dimensions.com/"
+  },
+  {
+    "part": 139,
+    "name": "Tiny Wow",
+    "category": "General",
+    "description": "Tons of tools for pdfs, videos, images and more",
+    "url": "https://tinywow.com/"
+  },
+  {
+    "part": 140,
+    "name": "Ostagram",
+    "category": "General",
+    "description": "Combine a picture with another using it’s style",
+    "url": "https://www.ostagram.me/"
+  },
+  {
+    "part": 141,
+    "name": "Fake You",
+    "category": "General",
+    "description": "Text to speech using different characters",
+    "url": "https://fakeyou.com/"
+  },
+  {
+    "part": 142,
+    "name": "Wombo Art",
+    "category": "General",
+    "description": "Type in a prompt and let an ai create a piece of art",
+    "url": "https://app.wombo.art/"
+  },
+  {
+    "part": 143,
+    "name": "Learn Anything",
+    "category": "General",
+    "description": "Find resources for anything you want to learn",
+    "url": "https://learn-anything.xyz/"
+  },
+  {
+    "part": 144,
+    "name": "Side Hustle Stack",
+    "category": "General",
+    "description": "Find side hustles to make extra money",
+    "url": "https://sidehustlestack.co/"
+  },
+  {
+    "part": 145,
+    "name": "Steam DB Sales",
+    "category": "General",
+    "description": "Current Steam Video Game deals",
+    "url": "https://steamdb.info/"
+  },
+  {
+    "part": 146,
+    "name": "I Fix it",
+    "category": "General",
+    "description": "Get step by step instructions on how to fix things",
+    "url": "https://www.ifixit.com/"
+  },
+  {
+    "part": 147,
+    "name": "Spoken",
+    "category": "General",
+    "description": "Find stores selling similar items with different names",
+    "url": "https://spoken.io/"
+  },
+  {
+    "part": 148,
+    "name": "Supercook",
+    "category": "General",
+    "description": "Get recipes using ingredients from your fridge",
+    "url": "https://www.supercook.com/#/"
+  },
+  {
+    "part": 149,
+    "name": "Roadtrippers",
+    "category": "General",
+    "description": "Plan the perfect road trip",
+    "url": "https://roadtrippers.com/"
+  },
+  {
+    "part": 150,
+    "name": "Copykat",
+    "category": "General",
+    "description": "Find recipes for popular restaurant foods",
+    "url": "https://copykat.com/"
+  },
+  {
+    "part": 151,
+    "name": "Flipp",
+    "category": "General",
+    "description": "Sales for your local grocery stores",
+    "url": "https://www.flipp.com"
+  },
+  {
+    "part": 152,
+    "name": "TableTopy",
+    "category": "General",
+    "description": "Sound effects for your Dungeons and Dragons Campaign",
+    "url": "https://www.tabletopy.com"
+  },
+  {
+    "part": 153,
+    "name": "What Should I Read Next?",
+    "category": "General",
+    "description": "Find recommendations for your next Book",
+    "url": "https://www.whatshouldireadnext.com"
+  },
+  {
+    "part": 154,
+    "name": "Baby AC",
+    "category": "General",
+    "description": "AI Prediction of what your baby will look like",
+    "url": "https://www.baby-ac.com"
+  },
+  {
+    "part": 155,
+    "name": "Piskel",
+    "category": "General",
+    "description": "Create Pixel Art Animations",
+    "url": "https://www.piskelapp.com"
+  },
+  {
+    "part": 156,
+    "name": "GG Deals",
+    "category": "General",
+    "description": "Find the best video game deals and sales",
+    "url": "https://www.gg.deals"
+  },
+  {
+    "part": 157,
+    "name": "Clip Drop UpScaler",
+    "category": "General",
+    "description": "Upscale and enhance your images",
+    "url": "https://clipdrop.co/image-upscaler"
+  },
+  {
+    "part": 158,
+    "name": "Watabou",
+    "category": "General",
+    "description": "Generators for your DND campaigns and stories",
+    "url": "https://www.watabou.itch.io"
+  },
+  {
+    "part": 159,
+    "name": "Split My Song",
+    "category": "General",
+    "description": "Split up audio and songs into vocals and instruments",
+    "url": "https://www.splitmysong.com"
+  },
+  {
+    "part": 160,
+    "name": "Make my Drive Fun",
+    "category": "General",
+    "description": "Find points of interests along you roadtrip",
+    "url": "https://www.makemydrivefun.com"
+  },
+  {
+    "part": 161,
+    "name": "Voice Changer",
+    "category": "General",
+    "description": "Upload your audio and change your voice",
+    "url": "https://www.voicechanger.io"
+  },
+  {
+    "part": 162,
+    "name": "Excel Formula Bot",
+    "category": "General",
+    "description": "Generate excel formulas by describing them",
+    "url": "https://www.excelformulabot.com"
+  },
+  {
+    "part": 163,
+    "name": "OCW MIT",
+    "category": "General",
+    "description": "Find Free courses that were taught at MIT",
+    "url": "https://www.ocw.mit.edu"
+  },
+  {
+    "part": 164,
+    "name": "ZMO",
+    "category": "General",
+    "description": "Remove unwanted things from pictures",
+    "url": "https://www.remover.zmo.ai"
+  },
+  {
+    "part": 165,
+    "name": "How Long to Beat",
+    "category": "General",
+    "description": "Find out how long it takes to beat different video games",
+    "url": "https://www.howlongtobeat.com"
+  },
+  {
+    "part": 166,
+    "name": "Sweet Home 3D",
+    "category": "General",
+    "description": "Design your dream home in your browser",
+    "url": "https://www.sweethome3d.com/SweetHome3DJSOnline.jsp"
+  },
+  {
+    "part": 167,
+    "name": "Most Dangerous Writing App",
+    "category": "General",
+    "description": "Don’t stop writing or lose your progress",
+    "url": "https://www.squibler.io/dangerous-writing-prompt-app"
+  },
+  {
+    "part": 168,
+    "name": "Strobox",
+    "category": "General",
+    "description": "Get help taking and editing your photos",
+    "url": "https://www.strobox.com/photos"
+  },
+  {
+    "part": 169,
+    "name": "Craiyon",
+    "category": "General",
+    "description": "AI Text to Picture generator",
+    "url": "https://www.craiyon.com"
+  },
+  {
+    "part": 170,
+    "name": "AD Auris",
+    "category": "General",
+    "description": "Turn articles into a podcast",
+    "url": "https://play.ad-auris.com/"
+  },
+  {
+    "part": 171,
+    "name": "Craftle",
+    "category": "General",
+    "description": "Get room design ideas",
+    "url": "https://www.craftle.app"
+  },
+  {
+    "part": 172,
+    "name": "Chunkbase",
+    "category": "General",
+    "description": "Generate an entire Minecraft map using your seed number",
+    "url": "https://www.chunkbase.com"
+  },
+  {
+    "part": 174,
+    "name": "Palette fm",
+    "category": "General",
+    "description": "Colorize black and white photos",
+    "url": "https://www.palette.fm"
+  },
+  {
+    "part": 175,
+    "name": "Rasterbator",
+    "category": "General",
+    "description": "Upsize your photos to create posters and cutouts",
+    "url": "https://www.rasterbator.net"
+  },
+  {
+    "part": 176,
+    "name": "Steamdb Calculator",
+    "category": "General",
+    "description": "Find how much your steam account is worth",
+    "url": "https://www.steamdb.info/calculator"
+  },
+  {
+    "part": 178,
+    "name": "Playphrase",
+    "category": "General",
+    "description": "Type in a phrase and find movie clips",
+    "url": "https://www.playphrase.me/"
+  },
+  {
+    "part": 179,
+    "name": "My Food Data",
+    "category": "General",
+    "description": "Get Tools for Food and Nutrition. Compare two foods.",
+    "url": "https://www.myfooddata.com/"
+  },
+  {
+    "part": 180,
+    "name": "Kassoon",
+    "category": "General",
+    "description": "Tools and generators for DND and Warhammer",
+    "url": "https://www.kassoon.com/"
+  },
+  {
+    "part": 181,
+    "name": "Image Amigo",
+    "category": "General",
+    "description": "Find tools to edit your images",
+    "url": "https://imageamigo.com/"
+  },
+  {
+    "part": 182,
+    "name": "PDF Escape",
+    "category": "General",
+    "description": "Tools to edits your pdfs",
+    "url": "https://www.pdfescape.com/"
+  },
+  {
+    "part": 183,
+    "name": "Minecraft Tools",
+    "category": "General",
+    "description": "Tools you can use for Minecraft",
+    "url": "https://minecraft.tools/"
+  },
+  {
+    "part": 184,
+    "name": "Cheap Shark",
+    "category": "General",
+    "description": "Find Deals on Video Games",
+    "url": "https://www.cheapshark.com/"
+  },
+  {
+    "part": 185,
+    "name": "Rome 2 Rio",
+    "category": "General",
+    "description": "Find out how to travel from place to place",
+    "url": "https://www.rome2rio.com/"
+  },
+  {
+    "part": 186,
+    "name": "Sheet Formula",
+    "category": "General",
+    "description": "Have ai generate formulas for excel based on prompts",
+    "url": "https://sheetformula.com/"
+  },
+  {
+    "part": 187,
+    "name": "Polotno Studio",
+    "category": "General",
+    "description": "Free alternative to Canva",
+    "url": "https://studio.polotno.com/"
+  },
+  {
+    "part": 188,
+    "name": "Repair Clinic",
+    "category": "General",
+    "description": "Find repair videos and manuals for your appliances",
+    "url": "https://www.repairclinic.com/"
+  },
+  {
+    "part": 189,
+    "name": "Chat GPT",
+    "category": "General",
+    "description": "Have ai write literally anything for you.",
+    "url": "https://chat.openai.com/"
+  },
+  {
+    "part": 190,
+    "name": "Diffuse the Rest",
+    "category": "General",
+    "description": "Convert your doodles into realistic pictures",
+    "url": "https://huggingface.co/spaces/huggingface-projects/diffuse-the-rest"
+  },
+  {
+    "part": 191,
+    "name": "Simple PDF",
+    "category": "General",
+    "description": "Easily edit pdf documents with no sign up required",
+    "url": "https://simplepdf.eu/"
+  },
+  {
+    "part": 192,
+    "name": "Build ai Space",
+    "category": "General",
+    "description": "Have ai build apps for you",
+    "url": "https://www.buildai.space/"
+  },
+  {
+    "part": 193,
+    "name": "Open ai Detector",
+    "category": "General",
+    "description": "Detect if papers were ai generated",
+    "url": "https://openai-openai-detector.hf.space/"
+  },
+  {
+    "part": 194,
+    "name": "Word Spinner",
+    "category": "General",
+    "description": "Spin papers or articles to sound different (USE AD BLOCKER)",
+    "url": "https://word-spinner.com/#"
+  },
+  {
+    "part": 195,
+    "name": "Labs Open ai",
+    "category": "General",
+    "description": "Fix photobombed or bad pictures using ai",
+    "url": "https://labs.openai.com/"
+  },
+  {
+    "part": 196,
+    "name": "Free Subtitles",
+    "category": "General",
+    "description": "Have ai generate subtitles for videos",
+    "url": "https://freesubtitles.ai/"
+  },
+  {
+    "part": 197,
+    "name": "Remote Rocket Ship",
+    "category": "General",
+    "description": "Collection of remote jobs from around the internet.",
+    "url": "https://www.remoterocketship.com/"
+  },
+  {
+    "part": 198,
+    "name": "Chef GPT",
+    "category": "General",
+    "description": "Have Chat GPT create recipes for you based on your ingredients",
+    "url": "https://www.chefgpt.xyz/"
+  },
+  {
+    "part": 200,
+    "name": "Hey It’s Free",
+    "category": "General",
+    "description": "Find free stuff on your birthday",
+    "url": "https://www.heyitsfree.net/"
+  },
+  {
+    "part": 201,
+    "name": "Secret Menus",
+    "category": "General",
+    "description": "List of secret menu items from restaurants",
+    "url": "https://secretmenus.com/"
+  },
+  {
+    "part": 202,
+    "name": "Gmail Reddit Skin",
+    "category": "General",
+    "description": "View subreddits with a Gmail Skin",
+    "url": "https://niturobert.github.io/gmailkit/"
+  },
+  {
+    "part": 203,
+    "name": "Reimagine Home",
+    "category": "General",
+    "description": "Have ai redesign a room in your home",
+    "url": "https://www.reimaginehome.ai/"
+  },
+  {
+    "part": 204,
+    "name": "GPT GO",
+    "category": "General",
+    "description": "Google search with chatGPT",
+    "url": "https://gptgo.ai/"
+  },
+  {
+    "part": 205,
+    "name": "Busy Simulator",
+    "category": "General",
+    "description": "Pretend like you are busy at work with notifications",
+    "url": "https://busysimulator.com/"
+  },
+  {
+    "part": 206,
+    "name": "Chat Doc",
+    "category": "General",
+    "description": "Upload a PDF and have ai answer your questions about it",
+    "url": "https://chatdoc.com/"
+  },
+  {
+    "part": 207,
+    "name": "GPT Excel",
+    "category": "General",
+    "description": "Have ai generate excel and google sheet formulas",
+    "url": "https://gptexcel.uk/"
+  },
+  {
+    "part": 208,
+    "name": "Face Check",
+    "category": "General",
+    "description": "Find other pictures of you on the internet using facial recognition",
+    "url": "https://facecheck.id/"
+  },
+  {
+    "part": 209,
+    "name": "Nvidia Broadcast",
+    "category": "General",
+    "description": "An app that forces your eyes to always look at the camera",
+    "url": "https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-app/"
+  },
+  {
+    "part": 210,
+    "name": "Vidmix",
+    "category": "General",
+    "description": "Free in browser video editor",
+    "url": "https://vidmix.app/"
+  },
+  {
+    "part": 211,
+    "name": "Flash Point",
+    "category": "General",
+    "description": "Play old school flash games",
+    "url": "https://flashpointarchive.org/"
+  },
+  {
+    "part": 212,
+    "name": "Gamma App",
+    "category": "General",
+    "description": "Let ai generate presentations slides",
+    "url": "https://gamma.app/"
+  },
+  {
+    "part": 213,
+    "name": "Runway ML",
+    "category": "General",
+    "description": "Create videos using different styles and text to video",
+    "url": "https://app.runwayml.com/"
+  },
+  {
+    "part": 214,
+    "name": "Instaverse",
+    "category": "General",
+    "description": "Create fantasy worlds just using text",
+    "url": "https://ilumineai.github.io/instaverse/"
+  },
+  {
+    "part": 215,
+    "name": "Recraft ai",
+    "category": "General",
+    "description": "create vector images using text and easily edit them",
+    "url": "https://recraft.ai/"
+  },
+  {
+    "part": 216,
+    "name": "Table Top Audio",
+    "category": "General",
+    "description": "Get sonud effects for your DND campaign",
+    "url": "https://tabletopaudio.com/"
+  },
+  {
+    "part": 217,
+    "name": "Skybox Blockade",
+    "category": "General",
+    "description": "Create 3d worlds with text",
+    "url": "https://skybox.blockadelabs.com/"
+  },
+  {
+    "part": 218,
+    "name": "Pika Labs",
+    "category": "General",
+    "description": "Animate and create videos with text",
+    "url": "https://www.pika.art/"
+  },
+  {
+    "part": 219,
+    "name": "3d CSM Ai",
+    "category": "General",
+    "description": "Create a 3d mesh with an image",
+    "url": "https://3d.csm.ai/"
+  },
+  {
+    "part": 220,
+    "name": "Suno Ai",
+    "category": "General",
+    "description": "Create ai generated songs with text",
+    "url": "https://suno.ai/discord"
+  },
+  {
+    "part": 221,
+    "name": "Melodice",
+    "category": "General",
+    "description": "Find songs for board games",
+    "url": "https://melodice.org/"
+  },
+  {
+    "part": 222,
+    "name": "Rock Auto",
+    "category": "General",
+    "description": "Find parts for cars",
+    "url": "https://www.rockauto.com/"
+  },
+  {
+    "part": 223,
+    "name": "Movie Wiser",
+    "category": "General",
+    "description": "Find movie and shows with text",
+    "url": "https://moviewiser.com/"
+  },
+  {
+    "part": 224,
+    "name": "Ideogram",
+    "category": "General",
+    "description": "Ai Art generator with text",
+    "url": "https://ideogram.ai/"
+  },
+  {
+    "part": 225,
+    "name": "Goblin Tools",
+    "category": "General",
+    "description": "App to help organize your tasks",
+    "url": "https://goblin.tools/"
+  },
+  {
+    "part": 226,
+    "name": "Nvidia Canvas",
+    "category": "General",
+    "description": "Create landscapes with bad drawings",
+    "url": "https://www.nvidia.com/en-us/studio/canvas/"
+  },
+  {
+    "part": 227,
+    "name": "Ai Home Design",
+    "category": "General",
+    "description": "Have ai redesign your home based on your pictures",
+    "url": "https://aihomedesign.com/"
+  },
+  {
+    "part": 228,
+    "name": "1 Aauto Videos",
+    "category": "General",
+    "description": "Videos to learn how to fix your automobile",
+    "url": "https://www.1aauto.com/videos"
+  },
+  {
+    "part": 229,
+    "name": "Brick Link",
+    "category": "General",
+    "description": "Make lego designs on your computer",
+    "url": "https://www.bricklink.com/v2/main.page"
+  },
+  {
+    "part": 230,
+    "name": "Video to Blog",
+    "category": "General",
+    "description": "Generate blog posts based on youtube videos",
+    "url": "https://www.videotoblog.ai/"
+  },
+  {
+    "part": 231,
+    "name": "Mikrotakt",
+    "category": "General",
+    "description": "Seperate songs into different instruments",
+    "url": "https://mikrotakt.app/"
+  },
+  {
+    "part": 232,
+    "name": "Luma Labs Genie",
+    "category": "General",
+    "description": "Text to 3d Objects and AR",
+    "url": "https://lumalabs.ai/genie"
+  },
+  {
+    "part": 233,
+    "name": "Krea Fun Logos",
+    "category": "General",
+    "description": "Add logos into ai generated photos",
+    "url": "https://www.krea.ai/fun/logos"
+  },
+  {
+    "part": 234,
+    "name": "Make it Real Draw",
+    "category": "General",
+    "description": "Generate apps and websites based on your drawings",
+    "url": "https://makereal.tldraw.com/"
+  },
+  {
+    "part": 235,
+    "name": "Fake Detail",
+    "category": "General",
+    "description": "Create fake text messages",
+    "url": "https://fakedetail.com/"
+  },
+  {
+    "part": 237,
+    "name": "Sketch 2 App",
+    "category": "General",
+    "description": "Turn your sketchs into websites and apps",
+    "url": "https://sketch2app.io/"
+  },
+  {
+    "part": 238,
+    "name": "Draw Fast (Shutdown)",
+    "category": "General",
+    "description": "No longer works",
+    "url": "https://drawfast.tldraw.com/"
+  },
+  {
+    "part": 239,
+    "name": "Cooked Wiki",
+    "category": "General",
+    "description": "Add to the url to shorten recipe websites",
+    "url": "https://cooked.wiki/"
+  },
+  {
+    "part": 240,
+    "name": "Appliance part pros",
+    "category": "General",
+    "description": "Find parts and diagrams for your appliances",
+    "url": "https://www.appliancepartspros.com/"
+  },
+  {
+    "part": 241,
+    "name": "Krea Realtime",
+    "category": "General",
+    "description": "Convert your sketchs into art in real time",
+    "url": "https://www.krea.ai/apps/image/realtime"
+  },
+  {
+    "part": 242,
+    "name": "My 00s tv",
+    "category": "General",
+    "description": "Watch tv and commercials from the 2000s",
+    "url": "https://00s.myretrotvs.com/"
+  },
+  {
+    "part": 243,
+    "name": "Campfire writing",
+    "category": "General",
+    "description": "DND tracker for your campaigns",
+    "url": "https://www.campfirewriting.com/"
+  },
+  {
+    "part": 244,
+    "name": "Still Tasty",
+    "category": "General",
+    "description": "Find out if your expired food is still good to eat",
+    "url": "https://stilltasty.com/"
+  },
+  {
+    "part": 245,
+    "name": "Eye candy",
+    "category": "General",
+    "description": "Find different filming techniques for your videos",
+    "url": "https://eyecannndy.com/"
+  },
+  {
+    "part": 255,
+    "name": "Flight aware",
+    "category": "General",
+    "description": "Track airplanes in realtime",
+    "url": "https://flightaware.com/live/map"
+  },
+  {
+    "part": 256,
+    "name": "Gov Deals",
+    "category": "General",
+    "description": "Find goverment deals on anything",
+    "url": "https://www.govdeals.com/"
+  },
+  {
+    "part": 257,
+    "name": "Car Care Kiosk",
+    "category": "General",
+    "description": "Find helpful videos on how to repair your car",
+    "url": "https://www.carcarekiosk.com/"
+  },
+  {
+    "part": 258,
+    "name": "Notable People",
+    "category": "General",
+    "description": "Find notable people from everywhere in the world",
+    "url": "https://tjukanovt.github.io/notable-people"
+  },
+  {
+    "part": 259,
+    "name": "Hugging Face",
+    "category": "General",
+    "description": "A giant directory of ai tools you can test",
+    "url": "https://huggingface.co/"
+  },
+  {
+    "part": 260,
+    "name": "Luma Labs",
+    "category": "General",
+    "description": "Convert your videos into 3d renderings",
+    "url": "https://lumalabs.ai/"
+  },
+  {
+    "part": 261,
+    "name": "Am I Flying On A Boeing",
+    "category": "General",
+    "description": "Find out if your flight is on a boeing airplane",
+    "url": "https://amiflyingonaboeing.com/"
+  },
+  {
+    "part": 262,
+    "name": "Hire Flow",
+    "category": "General",
+    "description": "Get a performance score on your resume and suggestions on how to improve it",
+    "url": "https://hireflow.net/"
+  }
+]
