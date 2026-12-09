@@ -1,0 +1,60 @@
+name: Scrape Powerful Websites
+
+# Keep sites.json fresh from the public mirror of Matty McTech's
+# Powerful Websites series. Runs on a schedule, and can also be
+# run by hand from the Actions tab (workflow_dispatch).
+#
+# What it does:
+#   1. Runs scripts/scrape.py, which fetches the public mirror
+#      (eeducationgroup.com, Parts 1-262) and merges any NEW entries
+#      into sites.json. It never deletes entries and never overwrites
+#      the 15 McStumble entries already in the file.
+#   2. If sites.json changed, commits and pushes that one file.
+#      If nothing is new, the job ends with no commit.
+#   3. GitHub Pages rebuilds automatically from the push.
+#
+# Safety guards (in the script, not just here):
+#   - The script refuses to overwrite sites.json unless it scraped
+#     at least 100 valid entries (source down / layout changed).
+#   - After writing, it re-reads sites.json and checks for valid
+#     JSON, duplicate URLs/names, and http(s) URLs only.
+#   - Only public pages are fetched. No login, no paywall bypass:
+#     mcstumble.com/powerful only shows 15 entries free, so the
+#     public mirror is the source for the full list.
+
+on:
+  schedule:
+    # Every Sunday at 09:00 UTC (weekly - the series updates slowly,
+    # and weekly keeps the load on the source site low).
+    - cron: "0 9 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Scrape and update sites.json
+        run: python scripts/scrape.py
+
+      - name: Commit and push if sites.json changed
+        run: |
+          if git diff --quiet -- sites.json; then
+            echo "No new entries - nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add sites.json
+          git commit -m "Scrape: update sites.json with new Powerful Websites entries"
+          git push
